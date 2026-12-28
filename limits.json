@@ -1,0 +1,12 @@
+{
+  "name": "Grok",
+  "windows": [
+    {
+      "label": "每周",
+      "used": 3.8,
+      "of": 100,
+      "resets_at": 1798590660,
+      "minutes": 10080
+    }
+  ]
+}
