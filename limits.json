@@ -3,9 +3,9 @@
   "windows": [
     {
       "label": "每周",
-      "used": 3.5,
+      "used": 3.6,
       "of": 100,
-      "resets_at": 1799195460,
+      "resets_at": 1799199060,
       "minutes": 10080
     }
   ]
